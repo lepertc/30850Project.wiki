@@ -1,6 +1,6 @@
 What influences overall traffic? and for certain stations
  - What influences at a specific station?
-What influences traffic in between specific stations?
+ - (What influences traffic in between specific stations?)
  - Based on our data, are certain trips predictable?
 
 What influences in the length of a trip/speed, or any other attribute of trip?
