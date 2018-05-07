@@ -1,13 +1,13 @@
-What influences overall traffic? and for certain stations
+What influences overall traffic? and for certain stations Chloé
  - What influences at a specific station?
  - (What influences traffic in between specific stations?)
  - Based on our data, are certain trips predictable?
 
-What influences in the length of a trip/speed, or any other attribute of trip?
+What influences in the length of a trip/speed, or any other attribute of trip? Josh
 
-What influences traffic at different time of day?
+What influences traffic at different time of day? Nick
 
-How do members and non-members differ?
+How do members and non-members differ? Erin
 
 X 
 
