@@ -1,3 +1,5 @@
+Write it here: https://docs.google.com/document/d/1Hy9SSog5aOOJx7cH-MteNRop1_l3VK2D8mTmvuWZH-E/edit?usp=sharing
+
 What influences overall traffic? and for certain stations Chloé
  - What influences at a specific station?
  - (What influences traffic in between specific stations?)
